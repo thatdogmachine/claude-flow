@@ -63,7 +63,7 @@
     "agentic-flow": "^2.0.1-alpha.80"
   },
   "overrides": {
-    "hono": ">=4.11.4"
+    "hono": ">=4.12.12"
   },
   "devDependencies": {
     "@types/bcrypt": "^5.0.2",
